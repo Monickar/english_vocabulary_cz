@@ -1,0 +1,544 @@
+[
+  {
+    "name": "lever",
+    "trans": [
+      "杠杆；手段"
+    ]
+  },
+  {
+    "name": "psychologist",
+    "trans": [
+      "心理学家",
+      "note: corrected from 'pcycologist'"
+    ]
+  },
+  {
+    "name": "nurture",
+    "trans": [
+      "养育；培养；后天培养"
+    ]
+  },
+  {
+    "name": "trap",
+    "trans": [
+      "陷阱；困住"
+    ]
+  },
+  {
+    "name": "proverb",
+    "trans": [
+      "谚语"
+    ]
+  },
+  {
+    "name": "temptation",
+    "trans": [
+      "诱惑"
+    ]
+  },
+  {
+    "name": "tendency",
+    "trans": [
+      "倾向；趋势"
+    ]
+  },
+  {
+    "name": "obesity",
+    "trans": [
+      "肥胖症"
+    ]
+  },
+  {
+    "name": "staircase",
+    "trans": [
+      "楼梯；楼梯间"
+    ]
+  },
+  {
+    "name": "bakery",
+    "trans": [
+      "面包店；烘焙坊"
+    ]
+  },
+  {
+    "name": "flat cardboard boxes",
+    "trans": [
+      "扁平纸板箱"
+    ]
+  },
+  {
+    "name": "bottles of spray",
+    "trans": [
+      "喷雾瓶"
+    ]
+  },
+  {
+    "name": "wipe the weighing scales",
+    "trans": [
+      "擦拭称重秤"
+    ]
+  },
+  {
+    "name": "melt",
+    "trans": [
+      "融化；溶解"
+    ]
+  },
+  {
+    "name": "asthma",
+    "trans": [
+      "哮喘"
+    ]
+  },
+  {
+    "name": "fitness",
+    "trans": [
+      "健康；体能；适合"
+    ]
+  },
+  {
+    "name": "put off running",
+    "trans": [
+      "推迟跑步；拖延锻炼"
+    ]
+  },
+  {
+    "name": "schedule",
+    "trans": [
+      "时间表；安排；计划"
+    ]
+  },
+  {
+    "name": "reassured",
+    "trans": [
+      "放心的；被安慰的"
+    ]
+  },
+  {
+    "name": "spoiled",
+    "trans": [
+      "宠坏的；被惯坏的"
+    ]
+  },
+  {
+    "name": "spine",
+    "trans": [
+      "脊柱；脊椎；书脊"
+    ]
+  },
+  {
+    "name": "come away from",
+    "trans": [
+      "离开；脱落"
+    ]
+  },
+  {
+    "name": "bend",
+    "trans": [
+      "弯曲；屈服"
+    ]
+  },
+  {
+    "name": "bother",
+    "trans": [
+      "打扰；麻烦；烦恼"
+    ]
+  },
+  {
+    "name": "can't be bothered to do",
+    "trans": [
+      "不想做；懒得做"
+    ]
+  },
+  {
+    "name": "dump",
+    "trans": [
+      "倾倒；丢弃；扔掉"
+    ]
+  },
+  {
+    "name": "drawn to",
+    "trans": [
+      "被吸引到"
+    ]
+  },
+  {
+    "name": "attic",
+    "trans": [
+      "阁楼；顶楼"
+    ]
+  },
+  {
+    "name": "used to",
+    "trans": [
+      "过去常常（现在不再）"
+    ]
+  },
+  {
+    "name": "toddlers",
+    "trans": [
+      "幼儿；学步儿童"
+    ]
+  },
+  {
+    "name": "refreshments",
+    "trans": [
+      "点心；饮料；茶点"
+    ]
+  },
+  {
+    "name": "as",
+    "trans": [
+      "因为；由于"
+    ]
+  },
+  {
+    "name": "agenda",
+    "trans": [
+      "议程；日程表"
+    ]
+  },
+  {
+    "name": "emissions",
+    "trans": [
+      "排放物；废气"
+    ]
+  },
+  {
+    "name": "invasive",
+    "trans": [
+      "入侵的；侵入性的"
+    ]
+  },
+  {
+    "name": "availability",
+    "trans": [
+      "可用性；可获得性"
+    ]
+  },
+  {
+    "name": "forest",
+    "trans": [
+      "森林"
+    ]
+  },
+  {
+    "name": "recreational",
+    "trans": [
+      "娱乐的；消遣的"
+    ]
+  },
+  {
+    "name": "intervention",
+    "trans": [
+      "干预；介入"
+    ]
+  },
+  {
+    "name": "rear cattle",
+    "trans": [
+      "养牛；饲养牛"
+    ]
+  },
+  {
+    "name": "fig",
+    "trans": [
+      "无花果"
+    ]
+  },
+  {
+    "name": "tropical",
+    "trans": [
+      "热带的"
+    ]
+  },
+  {
+    "name": "consult",
+    "trans": [
+      "咨询；请教；查阅"
+    ]
+  },
+  {
+    "name": "coastal",
+    "trans": [
+      "沿海的；海岸的"
+    ]
+  },
+  {
+    "name": "theatre",
+    "trans": [
+      "剧院；戏院"
+    ]
+  },
+  {
+    "name": "waitress",
+    "trans": [
+      "女服务员"
+    ]
+  },
+  {
+    "name": "leaflet",
+    "trans": [
+      "传单；小册子"
+    ]
+  },
+  {
+    "name": "deposit",
+    "trans": [
+      "存款；定金；沉积物"
+    ]
+  },
+  {
+    "name": "spectacle",
+    "trans": [
+      "壮观景象；眼镜"
+    ]
+  },
+  {
+    "name": "immense",
+    "trans": [
+      "巨大的；无限的"
+    ]
+  },
+  {
+    "name": "embarking",
+    "trans": [
+      "开始；登船；从事"
+    ]
+  },
+  {
+    "name": "mineral",
+    "trans": [
+      "矿物；矿物质"
+    ]
+  },
+  {
+    "name": "snap photos",
+    "trans": [
+      "拍照；抓拍照片"
+    ]
+  },
+  {
+    "name": "april",
+    "trans": [
+      "四月"
+    ]
+  },
+  {
+    "name": "squashed",
+    "trans": [
+      "压扁的；挤扁的"
+    ]
+  },
+  {
+    "name": "stage",
+    "trans": [
+      "舞台；阶段"
+    ]
+  },
+  {
+    "name": "appearance",
+    "trans": [
+      "外貌；出现"
+    ]
+  },
+  {
+    "name": "hidden",
+    "trans": [
+      "隐藏的",
+      "note: pronunciation: /ˈhɪdn/"
+    ]
+  },
+  {
+    "name": "vet",
+    "trans": [
+      "兽医；审查"
+    ]
+  },
+  {
+    "name": "tusk",
+    "trans": [
+      "獠牙；长牙"
+    ]
+  },
+  {
+    "name": "poach",
+    "trans": [
+      "偷猎；水煮"
+    ]
+  },
+  {
+    "name": "criteria",
+    "trans": [
+      "标准；准则（criterion的复数）"
+    ]
+  },
+  {
+    "name": "terminology",
+    "trans": [
+      "术语；专业词汇"
+    ]
+  },
+  {
+    "name": "devastating",
+    "trans": [
+      "毁灭性的；令人震惊的"
+    ]
+  },
+  {
+    "name": "decorative",
+    "trans": [
+      "装饰性的；装饰用的"
+    ]
+  },
+  {
+    "name": "plainer",
+    "trans": [
+      "更朴素的；更简单的（plain的比较级）"
+    ]
+  },
+  {
+    "name": "portion",
+    "trans": [
+      "部分；一份"
+    ]
+  },
+  {
+    "name": "get the hang of it",
+    "trans": [
+      "掌握；学会；找到窍门"
+    ]
+  },
+  {
+    "name": "slightly",
+    "trans": [
+      "稍微；略微"
+    ]
+  },
+  {
+    "name": "particularly",
+    "trans": [
+      "特别；尤其"
+    ]
+  },
+  {
+    "name": "provision",
+    "trans": [
+      "供应；提供；条款"
+    ]
+  },
+  {
+    "name": "cyclists",
+    "trans": [
+      "骑自行车的人"
+    ]
+  },
+  {
+    "name": "detracted",
+    "trans": [
+      "减损；贬低；转移注意力"
+    ]
+  },
+  {
+    "name": "deliberate",
+    "trans": [
+      "故意的；深思熟虑"
+    ]
+  },
+  {
+    "name": "hedge",
+    "trans": [
+      "树篱；对冲；规避"
+    ]
+  },
+  {
+    "name": "immediate",
+    "trans": [
+      "立即的；直接的"
+    ]
+  },
+  {
+    "name": "plague",
+    "trans": [
+      "瘟疫；鼠疫"
+    ]
+  },
+  {
+    "name": "mortality",
+    "trans": [
+      "死亡率"
+    ]
+  },
+  {
+    "name": "presumably",
+    "trans": [
+      "可能地；大概"
+    ]
+  },
+  {
+    "name": "blended",
+    "trans": [
+      "混合的；融合的"
+    ]
+  },
+  {
+    "name": "criticized",
+    "trans": [
+      "批评；指责"
+    ]
+  },
+  {
+    "name": "repetitive",
+    "trans": [
+      "重复的；单调的"
+    ]
+  },
+  {
+    "name": "pale",
+    "trans": [
+      "苍白的；暗淡的"
+    ]
+  },
+  {
+    "name": "dull",
+    "trans": [
+      "无聊的；迟钝的；阴沉的"
+    ]
+  },
+  {
+    "name": "disposable",
+    "trans": [
+      "一次性的；可支配的"
+    ]
+  },
+  {
+    "name": "barely",
+    "trans": [
+      "几乎不；勉强"
+    ]
+  },
+  {
+    "name": "bleak",
+    "trans": [
+      "荒凉的；暗淡的；令人沮丧的"
+    ]
+  },
+  {
+    "name": "military",
+    "trans": [
+      "军事的；军队"
+    ]
+  },
+  {
+    "name": "protest",
+    "trans": [
+      "抗议；反对"
+    ]
+  },
+  {
+    "name": "incredible",
+    "trans": [
+      "难以置信的；惊人的"
+    ]
+  }
+]
